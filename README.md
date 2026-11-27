@@ -40,3 +40,7 @@
 ⭐ **Open to AI Engineer, Backend and Full Stack roles. DMs open.** ⭐
 
 </div>
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=Rubel011&style=for-the-badge&color=3F97F7" alt="Profile Views"/>
+</div>
