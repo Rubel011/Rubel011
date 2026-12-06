@@ -26,11 +26,10 @@
 
 ### 🤝 Let's Connect
 
-<div align="center">
-
-[Email](mailto:rubelforidi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rubel-foridi) · [X](https://x.com/rubel_foridi) · [Portfolio](https://github.com/Rubel011)
-
-</div>
+- [LinkedIn](https://www.linkedin.com/in/rubel-foridi)
+- [X](https://x.com/rubel_foridi)
+- [Portfolio](https://github.com/Rubel011)
+- Email: [rubelforidi@gmail.com](mailto:rubelforidi@gmail.com)
 
 ---
 
