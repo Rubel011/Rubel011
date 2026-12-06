@@ -26,9 +26,9 @@
 
 ### 🤝 Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/rubel-foridi)
-- [X](https://x.com/rubel_foridi)
-- [Portfolio](https://github.com/Rubel011)
+- Portfolio: [https://github.com/Rubel011](https://github.com/Rubel011)
+- LinkedIn: [https://www.linkedin.com/in/rubel-foridi](https://www.linkedin.com/in/rubel-foridi)
+- X: [https://x.com/rubel_foridi](https://x.com/rubel_foridi)
 - Email: [rubelforidi@gmail.com](mailto:rubelforidi@gmail.com)
 
 ---
